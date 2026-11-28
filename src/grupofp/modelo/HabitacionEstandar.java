@@ -1,7 +1,14 @@
 package grupofp.modelo;
 
+import jakarta.persistence.DiscriminatorValue;
+import jakarta.persistence.Entity;
+
+@Entity
+@DiscriminatorValue("Estándar")
 public class HabitacionEstandar extends Habitacion {
     private String tipoCama;
+
+    public HabitacionEstandar() {}
 
     public HabitacionEstandar(String numero, int capacidad, double precioNoche, String tipoCama) {
         super(numero, capacidad, precioNoche);
