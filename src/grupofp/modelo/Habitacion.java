@@ -31,6 +31,9 @@ public abstract class Habitacion {
     @Column(name = "precio_noche")
     protected double precioNoche;
 
+    @Column(name = "detalle_extra")
+    private String detalleExtra;
+
     @ManyToOne
     @JoinColumn(name = "id_hotel", nullable = false)
     private Hotel hotel;
@@ -45,6 +48,9 @@ public abstract class Habitacion {
 
     public int getIdHabitacion() { return idHabitacion; }
     public void setIdHabitacion(int idHabitacion) { this.idHabitacion = idHabitacion; }
+
+    public String getDetalleExtra() { return detalleExtra; }
+    public void setDetalleExtra(String detalleExtra) { this.detalleExtra = detalleExtra; }
 
     public Hotel getHotel() { return hotel; }
     public void setHotel(Hotel hotel) { this.hotel = hotel; }
