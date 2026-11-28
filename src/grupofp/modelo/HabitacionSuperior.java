@@ -1,7 +1,14 @@
 package grupofp.modelo;
 
+import jakarta.persistence.DiscriminatorValue;
+import jakarta.persistence.Entity;
+
+@Entity
+@DiscriminatorValue("Superior")
 public class HabitacionSuperior extends Habitacion {
     private boolean tieneBalcon;
+
+    public HabitacionSuperior() {}
 
     public HabitacionSuperior(String numero, int capacidad, double precioNoche, boolean tieneBalcon) {
         super(numero, capacidad, precioNoche);
