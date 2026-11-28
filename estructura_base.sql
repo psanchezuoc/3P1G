@@ -58,7 +58,7 @@ CREATE TABLE `habitaciones` (
   `id_habitacion` int NOT NULL AUTO_INCREMENT,
   `numero` varchar(10) NOT NULL,
   `capacidad` int NOT NULL,
-  `precio_noche` decimal(10,2) NOT NULL,
+  `precio_noche` double NOT NULL,
   `categoria` varchar(20) NOT NULL,
   `detalle_extra` varchar(50) DEFAULT NULL,
   `id_hotel` int NOT NULL,
