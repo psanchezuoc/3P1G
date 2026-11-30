@@ -14,7 +14,7 @@ public class JPADAOFactory extends DAOFactory {
 
     @Override
     public ReservaDAO getReservaDAO() {
-        return null; // Persona 4 (ReservaJPADAOImpl)
+        return new ReservaJPADAOImpl(); // Persona 4 (ReservaJPADAOImpl)
     }
 
     @Override
