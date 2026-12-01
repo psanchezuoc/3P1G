@@ -8,7 +8,7 @@ DROP PROCEDURE IF EXISTS BuscarHabitacionesPorCategoria;
 DELIMITER //
 CREATE PROCEDURE BuscarHabitacionesPorCategoria(IN p_categoria VARCHAR(20))
 BEGIN
-    SELECT numero, capacidad, precio_noche, categoria, detalle_extra, id_hotel
+    SELECT id_habitacion, numero, capacidad, precio_noche, categoria, detalle_extra, id_hotel
     FROM habitaciones
     WHERE categoria = p_categoria
     ORDER BY precio_noche;

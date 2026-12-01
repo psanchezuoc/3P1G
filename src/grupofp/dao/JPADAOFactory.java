@@ -9,7 +9,7 @@ public class JPADAOFactory extends DAOFactory {
 
     @Override
     public HabitacionDAO getHabitacionDAO() {
-        return null; // Persona 3 (HabitacionJPADAOImpl)
+        return new HabitacionJPADAOImpl();
     }
 
     @Override
